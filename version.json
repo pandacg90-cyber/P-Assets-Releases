@@ -1,24 +1,24 @@
 {
-  "version": "2.5.9",
-  "display_version": "v2.5.9",
+  "version": "2.6.0",
+  "display_version": "v2.6.0",
   "published_at": "2026-12-08",
   "mandatory": true,
   "github_repo": "pandacg90-cyber/P-Assets-Releases",
   "download_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Update.zip",
   "installer_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Installer.exe",
-  "sha256": "4a4f789eaa6b753cdfbc843dbf12e5637e82c6e7748d69a42a5f1dfeab7e39db",
+  "sha256": "0cea5878b2e120bb32c3802842bb496f3b827fc238673b42580d6fe18029a36b",
   "changelog_ar": [
-    "توحيد إرسال التوكن (Authorization: Bearer) وهيدر (X-Client-Type: script) في جميع طلبات الإسكريبت بما فيها /api/assets و /images",
-    "معالجة صريحة لحالات انتهاء الاشتراك (403 expired) وإلغاء الجلسة (401 session_revoked) مع إيقاف فوري للـ Polling والطلبات الخلفية وعرض شاشة واضحة لتجديد الاشتراك",
-    "مسح فوري للكاش المحلي لنتائج البحث وروابط تيليجرام (telegram_link) وإلغاء التحميلات النشطة عند انتهاء الاشتراك أو إلغاء الجلسة",
-    "التحقق الصارم من صلاحية رابط تيليجرام وموافقة السيرفر قبل تشغيل خدمة التحميل الصامت (Telegram Download Service)",
-    "تفعيل دعم التحديث الأمني الإجباري لحماية الجلسات والاشتراكات"
+    "تسريع عملية الدمج (Merge) بمقدار 2x إلى 19x مع إصلاح XRef ودعم ملفات FBX/OBJ/3DS وإصلاح الإسقاط على الجروبات المغلقة والنوافذ الأربعة",
+    "سحب وإفلات فوري للبلوك بمجرد إفلات زر الماوس (مع دعم Shift للتكرار) مع تحويل مؤشر الماوس إلى علامة تحميل حتى جاهزية البلوك في المشهد",
+    "إعادة تصميم لوحة التفاصيل بشكل بسيط ومنمق (اسم البلوك واضح، الوصف بخط أصغر، أزرار المفضلة والديلي بورد والإبلاغ، والبلوكات المتشابهة)",
+    "تحديد الخامة تلقائياً داخل Slate Material Editor عند استخدام أداة الإرسال للـ SME وإصلاحات شاملة لشريط أدوات الخامات السريع",
+    "إصلاح زر Enter في نافذة تسجيل الدخول ليعمل على تسجيل الدخول مباشرة بدلاً من الإلغاء"
   ],
   "changelog_en": [
-    "Unified Authorization: Bearer <token> and X-Client-Type: script headers across all script requests including /api/assets and /images",
-    "Explicit handling of 403 expired and 401 session_revoked: immediately stops background polling, locks online browsing/downloading, and displays a clear subscription renewal screen",
-    "Immediate purge of all local in-memory search result caches (including telegram_link), inspector/visual search caches, and active Telegram downloads on expiry or session revocation",
-    "Strict pre-download verification ensuring telegram_link is valid and the server approves the session before launching Telegram Download Service",
-    "Hardened mandatory security update enforcement"
+    "2x–19x faster asset merges with fixed XRef import, explicit FBX/OBJ/3DS handling, closed-group picking, and 4-viewport drop support",
+    "Instant release-to-place Drag & Drop (hold Shift for multi-stamp mode) with a loading cursor until the block is ready in the scene",
+    "Clean, streamlined Details panel redesign featuring prominent title, smaller description, Favorite / Daily Board / Report actions, and Similar Blocks",
+    "Auto-select and focus materials in Slate Material Editor (SME) plus comprehensive Quick Material Toolbar hardening and stability fixes",
+    "Fixed Enter key in Login and Telegram dialogs so pressing Enter submits Sign In instead of Cancel"
   ]
 }
