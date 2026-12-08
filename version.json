@@ -1,24 +1,24 @@
 {
-  "version": "2.5.7",
-  "display_version": "v2.5.7",
-  "published_at": "2026-12-04",
-  "mandatory": false,
+  "version": "2.5.9",
+  "display_version": "v2.5.9",
+  "published_at": "2026-12-08",
+  "mandatory": true,
   "github_repo": "pandacg90-cyber/P-Assets-Releases",
   "download_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Update.zip",
   "installer_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Installer.exe",
-  "sha256": "6c059909bab72d898ad0809a696f90cd3ad8f24d61e24df8d752cff0333c8ba0",
+  "sha256": "4a4f789eaa6b753cdfbc843dbf12e5637e82c6e7748d69a42a5f1dfeab7e39db",
   "changelog_ar": [
-    "إضافة تتبع التحميلات المباشرة ونبضة الاتصال الحية (Online Presence Heartbeat) مع السيرفر",
-    "إصلاح تقطّع وتشوه الخط العربي والخلفية الرمادية في 3ds Max 2024 (Qt5 / PySide2)",
-    "تطوير الاتصال بالسيرفر مع fallback تلقائي لـ urllib وتجاوز إعدادات البروكسي المعطلة",
-    "تشخيص واضح لأخطاء الاتصال (مثل حظر Windows Firewall لـ 3dsmax.exe) مع زر إعادة المحاولة",
-    "استكمال ترجمة نافذة الإعدادات وإعادة فحص الاتصال والتصنيفات تلقائياً عند التحديث أو حفظ الإعدادات"
+    "توحيد إرسال التوكن (Authorization: Bearer) وهيدر (X-Client-Type: script) في جميع طلبات الإسكريبت بما فيها /api/assets و /images",
+    "معالجة صريحة لحالات انتهاء الاشتراك (403 expired) وإلغاء الجلسة (401 session_revoked) مع إيقاف فوري للـ Polling والطلبات الخلفية وعرض شاشة واضحة لتجديد الاشتراك",
+    "مسح فوري للكاش المحلي لنتائج البحث وروابط تيليجرام (telegram_link) وإلغاء التحميلات النشطة عند انتهاء الاشتراك أو إلغاء الجلسة",
+    "التحقق الصارم من صلاحية رابط تيليجرام وموافقة السيرفر قبل تشغيل خدمة التحميل الصامت (Telegram Download Service)",
+    "تفعيل دعم التحديث الأمني الإجباري لحماية الجلسات والاشتراكات"
   ],
   "changelog_en": [
-    "Added direct script download tracking and live online presence heartbeat with API server",
-    "Fixed broken Arabic font shaping and gray scroll container background in 3ds Max 2024 (Qt5/PySide2)",
-    "Added automatic requests-to-urllib fallback and dead Windows proxy bypass in API Client",
-    "Added clear connection error diagnostics (including Windows Firewall block detection) with Retry button",
-    "Completed Settings dialog bilingual localization and automatic connection/taxonomy re-check"
+    "Unified Authorization: Bearer <token> and X-Client-Type: script headers across all script requests including /api/assets and /images",
+    "Explicit handling of 403 expired and 401 session_revoked: immediately stops background polling, locks online browsing/downloading, and displays a clear subscription renewal screen",
+    "Immediate purge of all local in-memory search result caches (including telegram_link), inspector/visual search caches, and active Telegram downloads on expiry or session revocation",
+    "Strict pre-download verification ensuring telegram_link is valid and the server approves the session before launching Telegram Download Service",
+    "Hardened mandatory security update enforcement"
   ]
 }
