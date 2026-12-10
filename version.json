@@ -1,12 +1,12 @@
 {
   "version": "2.6.1",
   "display_version": "v2.6.1",
-  "published_at": "2026-12-08",
+  "published_at": "2026-12-10",
   "mandatory": true,
   "github_repo": "pandacg90-cyber/P-Assets-Releases",
   "download_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Update.zip",
   "installer_url": "https://github.com/pandacg90-cyber/P-Assets-Releases/releases/latest/download/P-Assets_Installer.exe",
-  "sha256": "e72f4e09b423f6cce6454986e1a44fc13b3ca7afb6dbe4ea0cf8a4a52ecbefe1",
+  "sha256": "ee22192dcd8ebed0bb949b00cf0574546874b0a05d3292bf451e3b58ddc7be40",
   "changelog_ar": [
     "إصلاح عاجل للسحب والإفلات في 3ds Max 2025 (Qt6): تجاوز نافذة صورة السحب المؤقتة (Qt653QWindowToolSaveBits / 3dsmax) عند التحقق من منطقة الإفلات على الـ Viewport",
     "منع فتح لوحة التفاصيل أثناء بدء سحب الكارت (الفتح عند إفلات النقرة فقط) لضمان سلاسة السحب والإفلات بدون تحرك الكروت",
